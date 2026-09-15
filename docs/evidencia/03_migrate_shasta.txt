@@ -1,0 +1,37 @@
+
+> fasto-token@1.0.0 migrate:shasta
+> tronbox migrate --network shasta --reset
+
+Using network 'shasta'.
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+Running migration: 1_initial_migration.js
+  Deploying Migrations...
+  Migrations:
+    (base58) TZ1uF3DMCgkuXacTXws52ja8yR1kYkgrPT
+    (hex) 41fccd5104702dfb774683694e857255a47028f5ae
+Saving successful migration to network...
+Saving artifacts...
+Running migration: 2_deploy_fasto.js
+
+[shasta] Owner inicial: TPNHPiBTSuy1ZHJJJmHExd4BcfYcxhwH3m
+
+  Deploying Fasto...
+  Fasto:
+    (base58) TCLVxQ6oUyyEaqKBuNC8TL5tPv8pTFVNr9
+    (hex) 4119f723ada0bc245151564d0ea7c79619c56c7916
+-----------------------------------------------
+  Token FASTO desplegado
+  Direccion del contrato: 4119f723ada0bc245151564d0ea7c79619c56c7916
+  Red: shasta
+  Owner: TPNHPiBTSuy1ZHJJJmHExd4BcfYcxhwH3m
+-----------------------------------------------
+  Guarda esta direccion y el TxID: se necesitan
+  para la verificacion en Tronscan.
+-----------------------------------------------
+
+Saving successful migration to network...
+Saving artifacts...

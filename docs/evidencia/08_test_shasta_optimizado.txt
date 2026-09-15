@@ -1,0 +1,47 @@
+
+> fasto-token@1.0.0 test:shasta
+> tronbox test --network shasta
+
+Using network 'shasta'.
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+Deploying contracts to development network...
+
+[shasta] Reutilizando contrato existente: TDSqeSTfsaQ8mMEZFY9XuxqV7oCNVqHzEe
+  (vacia FASTO_ADDRESS en .env para desplegar uno nuevo)
+
+Preparing JavaScript tests (if any)...
+
+
+  Contract: Fasto — Token TRC-20
+      [entorno] reutilizando TDSqeSTfsaQ8mMEZFY9XuxqV7oCNVqHzEe
+    Parametros del token
+      ✔ el nombre es "Fasto" (223ms)
+      ✔ el simbolo es "FASTO" (259ms)
+      ✔ tiene 18 decimales (258ms)
+      ✔ el supply total es 100,000,000 FASTO (246ms)
+      ✔ el owner recibio el supply completo al desplegar (245ms)
+    Supply fijo (mint deshabilitado)
+      ✔ el contrato NO expone ninguna funcion mint
+    Transferencias
+      ✔ permite transferir entre wallets (59204ms)
+      ✔ revierte si se transfiere mas del balance disponible (62461ms)
+    Burn
+      ✔ un holder puede quemar sus tokens y el supply baja (60301ms)
+    Pausable
+      ✔ arranca sin pausa (222ms)
+      ✔ el owner puede pausar y las transferencias revierten (127342ms)
+      ✔ el owner puede reanudar y las transferencias vuelven a funcionar (122781ms)
+      ✔ una wallet que no es owner NO puede pausar (58758ms)
+    Ownership
+      ✔ el owner inicial es la cuenta de despliegue (250ms)
+      ✔ el ownership se puede transferir y luego devolver (118267ms)
+      ✔ una wallet ajena NO puede transferir el ownership (55959ms)
+      ✔ el ownership NO se puede renunciar, ni siquiera por el owner (253ms)
+
+
+  17 passing (11m)
+

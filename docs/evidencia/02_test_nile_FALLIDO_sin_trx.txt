@@ -1,0 +1,12 @@
+
+> fasto-token@1.0.0 test
+> tronbox test --network nile
+
+Using network 'nile'.
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+Deploying contracts to development network...
+ERROR: BANDWITH_ERROR (Account resource insufficient error.) while broadcasting the transaction to create the contract Migrations

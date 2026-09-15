@@ -1,0 +1,23 @@
+{
+  "name": "fasto-token",
+  "version": "1.0.0",
+  "description": "Token FASTO — smart contract TRC-20 sobre TRON. CyborgDev, Fase 1.",
+  "private": true,
+  "scripts": {
+    "compile": "tronbox compile",
+    "compile:clean": "tronbox compile --compile-all",
+    "migrate:nile": "tronbox migrate --network nile --reset",
+    "migrate:shasta": "tronbox migrate --network shasta --reset",
+    "migrate:mainnet": "tronbox migrate --network mainnet",
+    "test": "tronbox test --network nile",
+    "test:shasta": "tronbox test --network shasta",
+    "test:local": "tronbox test --network development"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tronbox": "^4.0.0"
+  }
+}

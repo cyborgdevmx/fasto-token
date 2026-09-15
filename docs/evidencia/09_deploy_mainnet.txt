@@ -1,0 +1,30 @@
+Using network 'mainnet'.
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+Running migration: 2_deploy_fasto.js
+
+=============================================
+  DESPLIEGUE EN MAINNET — PRODUCCION
+  Owner inicial: TQ74nAWEpzsBUcN7JsS15nsHdFro9xESAD
+  Verifica esta direccion antes de continuar.
+=============================================
+
+  Deploying Fasto...
+  Fasto:
+    (base58) TTV1d8yqbu4yRgd4mrc7oZvAG8NiEpSkkg
+    (hex) 41c01d1e8dc5dbde929ba741cd5acb36e3c9077813
+-----------------------------------------------
+  Token FASTO desplegado
+  Direccion del contrato: 41c01d1e8dc5dbde929ba741cd5acb36e3c9077813
+  Red: mainnet
+  Owner: TQ74nAWEpzsBUcN7JsS15nsHdFro9xESAD
+-----------------------------------------------
+  Guarda esta direccion y el TxID: se necesitan
+  para la verificacion en Tronscan.
+-----------------------------------------------
+
+Saving successful migration to network...
+ERROR: Request failed with status code 429

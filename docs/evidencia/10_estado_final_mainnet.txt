@@ -1,0 +1,6 @@
+ESTADO FINAL EN MAINNET — TTV1d8yqbu4yRgd4mrc7oZvAG8NiEpSkkg
+
+  owner       : TQ74nAWEpzsBUcN7JsS15nsHdFro9xESAD
+  paused      : false
+  totalSupply : 100000000 FASTO
+  renounce    : REVIERTE con "FASTO: ownership no renunciable"

@@ -1,0 +1,13 @@
+# Claves privadas y secretos — NUNCA versionar
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dependencias
+node_modules/
+
+# Artefactos de compilacion
+build/
+flat.err

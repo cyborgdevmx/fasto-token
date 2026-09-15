@@ -1,0 +1,11 @@
+contrato   : TCLVxQ6oUyyEaqKBuNC8TL5tPv8pTFVNr9
+name/symbol: Fasto / FASTO
+decimals   : 18
+owner      : TPNHPiBTSuy1ZHJJJmHExd4BcfYcxhwH3m
+paused     : false
+totalSupply: 99999900 FASTO  (quemados: 100)
+
+saldos TRX restantes:
+  deployer  1706.2954 TRX
+  userA     56.7355 TRX
+  userB     29.8868 TRX

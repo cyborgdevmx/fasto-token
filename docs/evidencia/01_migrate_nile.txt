@@ -1,0 +1,37 @@
+
+> fasto-token@1.0.0 migrate:nile
+> tronbox migrate --network nile --reset
+
+Using network 'nile'.
+
+Compiling your contracts...
+===========================
+> Everything is up to date, there is nothing to compile.
+
+Running migration: 1_initial_migration.js
+  Replacing Migrations...
+  Migrations:
+    (base58) TSqCBVA8ePqch8a2uMUZFeTd8MVw6MCFxw
+    (hex) 41b8f6203df61e73e7f7de6609a9ed4a1dd25257e8
+Saving successful migration to network...
+Saving artifacts...
+Running migration: 2_deploy_fasto.js
+
+[nile] Owner inicial: TDaTJr21Za2VBDStVJYPD8b6LV6rQDrGaD
+
+  Deploying Fasto...
+  Fasto:
+    (base58) TX9ene9B3q2JgQ2F5HmcQZ4Ug4ZbgTYqqQ
+    (hex) 41e8545378d0888f2fff8bd55e7f6d1bdfeb077923
+-----------------------------------------------
+  Token FASTO desplegado
+  Direccion del contrato: 41e8545378d0888f2fff8bd55e7f6d1bdfeb077923
+  Red: nile
+  Owner: TDaTJr21Za2VBDStVJYPD8b6LV6rQDrGaD
+-----------------------------------------------
+  Guarda esta direccion y el TxID: se necesitan
+  para la verificacion en Tronscan.
+-----------------------------------------------
+
+Saving successful migration to network...
+Saving artifacts...
