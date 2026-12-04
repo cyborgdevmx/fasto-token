@@ -1,0 +1,55 @@
+# Análisis estático del contrato FASTO con Slither (Trail of Bits).
+# Corre cada lunes y con cada cambio en el contrato. Falla si aparece cualquier hallazgo de
+# severidad alta o media. www.fastogroup.com/seguridad muestra el resultado de la última ejecución.
+# Se analiza verification/Fasto_flat.sol: el mismo código que Tronscan verificó (perfect match),
+# con los parámetros exactos de compilación (solc 0.8.26, optimizer 200, evmVersion istanbul).
+name: Seguridad
+
+on:
+  push:
+    branches: [main]
+    paths: ['contracts/**', 'verification/**', '.github/workflows/seguridad.yml']
+  schedule:
+    - cron: '0 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  slither:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar Slither y solc 0.8.26
+        run: |
+          pip install slither-analyzer solc-select
+          solc-select install 0.8.26
+          solc-select use 0.8.26
+      - name: Analizar el contrato verificado
+        run: |
+          slither verification/Fasto_flat.sol \
+            --solc-args "--optimize --optimize-runs 200 --evm-version istanbul" \
+            --json slither.json --fail-medium || resultado=$?
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, collections
+          d = json.load(open('slither.json'))
+          r = (d.get('results') or {}).get('detectors', [])
+          c = collections.Counter(x['impact'] for x in r)
+          print('## Slither — contrato FASTO\n')
+          print('| Severidad | Hallazgos |\n|---|---|')
+          for s in ['High', 'Medium', 'Low', 'Informational', 'Optimization']:
+              print(f'| {s} | {c.get(s, 0)} |')
+          print('\nDetalle:\n')
+          for x in r:
+              print(f"- **{x['impact']}** · `{x['check']}` — {x['description'].splitlines()[0]}")
+          PY
+          exit ${resultado:-0}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slither
+          path: slither.json
