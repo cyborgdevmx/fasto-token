@@ -1,7 +1,7 @@
 # Token FASTO
 
-Smart contract TRC-20 sobre la red TRON. Desarrollado, auditado internamente y desplegado por
-**[Cyborg Development](https://cyborgdev.io)**.
+Smart contract TRC-20 sobre la red TRON. Desarrollado, auditado internamente y desplegado por el
+equipo técnico de FASTO.
 
 Este repositorio contiene el código fuente exacto del contrato que corre en mainnet, la suite de
 pruebas, el runbook de despliegue, la auditoría interna y un script para que cualquiera verifique en
