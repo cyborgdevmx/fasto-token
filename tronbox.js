@@ -1,7 +1,7 @@
 require('dotenv').config();
 
 /**
- * Configuracion TronBox — Token FASTO (CyborgDev, Fase 1)
+ * Configuracion TronBox — Token FASTO
  *
  * Las claves privadas NUNCA van en este archivo: se leen de .env,
  * que esta excluido del control de versiones via .gitignore.

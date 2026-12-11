@@ -1,7 +1,7 @@
 {
   "name": "fasto-token",
   "version": "1.0.0",
-  "description": "Token FASTO — smart contract TRC-20 sobre TRON. CyborgDev, Fase 1.",
+  "description": "Token FASTO — smart contract TRC-20 sobre TRON.",
   "private": true,
   "scripts": {
     "compile": "tronbox compile",

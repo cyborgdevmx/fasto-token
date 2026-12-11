@@ -3,7 +3,7 @@
 **Fecha:** 2026-07-30
 **Contrato:** `contracts/Fasto.sol` — TRC-20 sobre TRON
 **Commit auditado:** `421e3bf`
-**Auditor:** CyborgDev (revisión interna, no sustituye auditoría externa)
+**Auditor:** equipo técnico del proyecto (revisión interna, no sustituye auditoría externa)
 
 ## Alcance y método
 
